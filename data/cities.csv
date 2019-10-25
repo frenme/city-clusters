@@ -1,0 +1,396 @@
+name,country,population,latitude,longitude,coast
+Tokyo,Japan,35676000,35.685,139.7514,1
+New York,United States of America,19040000,40.75,-73.98,1
+Mexico City,Mexico,19028000,19.4424,-99.131,0
+Mumbai,India,18978000,19.017,72.857,1
+São Paulo,Brazil,18845000,-23.5587,-46.625,0
+Delhi,India,15926000,28.67,77.23,0
+Shanghai,China,14987000,31.2165,121.4365,1
+Kolkata,India,14787000,22.495,88.3247,1
+Dhaka,Bangladesh,12797394,23.7231,90.4086,1
+Buenos Aires,Argentina,12795000,-34.6025,-58.3975,1
+Los Angeles,United States of America,12500000,33.99,-118.18,1
+Karachi,Pakistan,12130000,24.87,66.99,1
+Cairo,Egypt,11893000,30.05,31.25,0
+Rio de Janeiro,Brazil,11748000,-22.925,-43.225,1
+Ōsaka,Japan,11294000,34.75,135.4601,1
+Beijing,China,11106000,39.9289,116.3883,0
+Manila,Philippines,11100000,14.6042,120.9822,1
+Moscow,Russia,10452000,55.7522,37.6155,0
+Istanbul,Turkey,10061000,41.105,29.01,1
+Paris,France,9904000,48.8667,2.3333,0
+Seoul,South Korea,9796000,37.5663,126.9997,1
+Lagos,Nigeria,9466000,6.4433,3.3915,1
+Jakarta,Indonesia,9125000,-6.1744,106.8294,1
+Chicago,United States of America,8990000,41.83,-87.7501,0
+Guangzhou,China,8829000,23.145,113.325,1
+London,United Kingdom,8567000,51.5,-0.1167,1
+Lima,Peru,8012000,-12.048,-77.0501,1
+Tehran,Iran,7873000,35.6719,51.4243,0
+Kinshasa,Congo (Kinshasa),7843000,-4.3297,15.315,0
+Bogota,Colombia,7772000,4.5964,-74.0833,0
+Shenzhen,China,7581000,22.5524,114.1221,1
+Wuhan,China,7243000,30.58,114.27,0
+Hong Kong,Hong Kong S.A.R.,7206000,22.305,114.185,1
+Tianjin,China,7180000,39.13,117.2,1
+Chennai,India,7163000,13.09,80.28,1
+Taipei,Taiwan,6900273,25.0358,121.5683,1
+Bangalore,India,6787000,12.97,77.56,0
+Bangkok,Thailand,6704000,13.75,100.5166,1
+Lahore,Pakistan,6577000,31.56,74.35,0
+Chongqing,China,6461000,29.565,106.595,0
+Hyderabad,India,6376000,17.4,78.48,0
+Santiago,Chile,5720000,-33.45,-70.667,0
+Miami,United States of America,5585000,25.7876,-80.2241,1
+Belo Horizonte,Brazil,5575000,-19.915,-43.915,0
+Madrid,Spain,5567000,40.4,-3.6834,0
+Philadelphia,United States of America,5492000,40.0,-75.17,1
+Ahmedabad,India,5375000,23.0301,72.58,0
+Ho Chi Minh City,Vietnam,5314000,10.78,106.695,1
+Toronto,Canada,5213000,43.7,-79.42,0
+Singapore,Singapore,5183700,1.293,103.8558,1
+Luanda,Angola,5172900,-8.8383,13.2344,1
+Baghdad,Iraq,5054000,33.3386,44.3939,0
+Barcelona,Spain,4920000,41.3833,2.1834,1
+Dallas,United States of America,4798000,32.82,-96.84,0
+Shenyeng,China,4787000,41.805,123.45,0
+Khartoum,Sudan,4754000,15.5881,32.5342,0
+Pune,India,4672000,18.53,73.85,0
+Sydney,Australia,4630000,-33.92,151.1852,1
+St. Petersburg,Russia,4553000,59.939,30.316,1
+Chittagong,Bangladesh,4529000,22.33,91.8,1
+Dongguan,China,4528000,23.0489,113.7447,1
+Atlanta,United States of America,4506000,33.83,-84.3999,0
+Boston,United States of America,4467000,42.33,-71.07,1
+Riyadh,Saudi Arabia,4465000,24.6408,46.7727,0
+Houston,United States of America,4459000,29.82,-95.34,1
+Hanoi,Vietnam,4378000,21.0333,105.85,0
+"Washington, D.C.",United States of America,4338000,38.8995,-77.0094,1
+Guadalajara,Mexico,4198000,20.67,-103.33,0
+Melbourne,Australia,4170000,-37.82,144.975,1
+Alexandria,Egypt,4165000,31.2,29.95,1
+Chengdu,China,4123000,30.67,104.07,0
+Detroit,United States of America,4101000,42.33,-83.0801,0
+Rangoon,Myanmar,4088000,16.7834,96.1667,1
+Xian,China,4009000,34.275,108.895,0
+Porto Alegre,Brazil,3917000,-30.05,-51.2,1
+Surat,India,3842000,21.2,72.84,1
+Abidjan,Ivory Coast,3802000,5.32,-4.04,1
+Brasília,Brazil,3716996,-15.7833,-47.9161,0
+Ankara,Turkey,3716000,39.9272,32.8644,0
+Monterrey,Mexico,3712000,25.67,-100.33,0
+Nanjing,China,3679000,32.05,118.78,0
+Montréal,Canada,3678000,45.5,-73.5833,1
+Guiyang,China,3662000,26.58,106.72,0
+Recife,Brazil,3651000,-8.0756,-34.9156,1
+Harbin,China,3621000,45.75,126.65,0
+Fortaleza,Brazil,3602319,-3.75,-38.58,1
+Phoenix,United States of America,3551000,33.54,-112.07,0
+Salvador,Brazil,3484000,-12.97,-38.48,1
+Busan,South Korea,3480000,35.0951,129.01,1
+San Francisco,United States of America,3450000,37.74,-122.46,1
+Johannesburg,South Africa,3435000,-26.17,28.03,0
+Berlin,Germany,3406000,52.5218,13.4015,0
+Algiers,Algeria,3354000,36.7631,3.0506,1
+Rome,Italy,3339000,41.896,12.4833,1
+Pyongyang,North Korea,3300000,39.0194,125.7547,1
+Medellín,Colombia,3297000,6.275,-75.575,0
+Kabul,Afghanistan,3277000,34.5167,69.1833,0
+Athens,Greece,3242000,37.9833,23.7333,1
+Nagoya,Japan,3230000,35.155,136.915,1
+Cape Town,South Africa,3215000,-33.92,18.435,1
+Changchun,China,3183000,43.865,125.34,0
+Casablanca,Morocco,3181000,33.6,-7.6164,1
+Dalian,China,3167000,38.9228,121.6298,1
+Kanpur,India,3162000,26.46,80.32,0
+Kano,Nigeria,3140000,12.0,8.52,0
+Tel Aviv-Yafo,Israel,3112000,32.08,34.77,1
+Addis Ababa,Ethiopia,3100000,9.0333,38.7,0
+Curitiba,Brazil,3084000,-25.42,-49.32,0
+Seattle,United States of America,3074000,47.57,-122.34,1
+Zibo,China,3061000,36.8,118.05,0
+Jeddah,Saudi Arabia,3012000,21.5169,39.2192,1
+Nairobi,Kenya,3010000,-1.2833,36.8167,0
+Hangzhou,China,3007000,30.25,120.17,1
+Caracas,Venezuela,2985000,10.501,-66.917,1
+Milan,Italy,2945000,45.47,9.205,0
+Kunming,China,2931000,25.07,102.68,0
+Dar es Salaam,Tanzania,2930000,-6.8,39.2683,1
+Jaipur,India,2917000,26.9211,75.81,0
+San Diego,United States of America,2916000,32.82,-117.18,1
+Taiyuan,China,2913000,37.875,112.5451,0
+Frankfurt,Germany,2895000,50.1,8.675,0
+Qingdao,China,2866000,36.09,120.33,1
+Surabaya,Indonesia,2845000,-7.2492,112.7508,1
+Lisbon,Portugal,2812000,38.7227,-9.1449,1
+Jinan,China,2798000,36.675,116.995,0
+Fukuoka,Japan,2792000,33.595,130.41,1
+Campinas,Brazil,2791000,-22.9,-47.1,0
+Kaohsiung,Taiwan,2769072,22.6333,120.2666,1
+Aleppo,Syria,2738000,36.23,37.17,0
+Durban,South Africa,2729000,-29.865,30.98,1
+Kiev,Ukraine,2709000,50.4334,30.5166,0
+Lucknow,India,2695000,26.855,80.915,0
+Zhengzhou,China,2636000,34.755,113.6651,0
+Taichung,Taiwan,2629323,24.1521,120.6817,1
+Ibadan,Nigeria,2628000,7.38,3.93,0
+Minneapolis,United States of America,2616000,44.98,-93.2518,0
+Fuzhou,China,2606000,26.08,119.3,1
+Changsha,China,2604000,28.2,112.97,0
+Dakar,Senegal,2604000,14.7158,-17.4731,1
+İzmir,Turkey,2587000,38.4361,27.1518,1
+Lanzhou,China,2561000,36.056,103.792,0
+Incheon,South Korea,2550000,37.4761,126.6422,1
+Sapporo,Japan,2544000,43.075,141.34,1
+Xiamen,China,2519000,24.45,118.08,1
+Guayaquil,Ecuador,2514000,-2.22,-79.92,1
+George Town,Malaysia,2500000,5.4136,100.3294,1
+San Juan,Puerto Rico,2478905,18.44,-66.13,1
+Mashhad,Iran,2469000,36.27,59.57,0
+Damascus,Syria,2466000,33.5,36.3,0
+Nagpur,India,2454000,21.17,79.09,0
+Jinxi,China,2426000,40.7503,120.83,1
+Shijianzhuang,China,2417000,38.05,114.48,0
+Tunis,Tunisia,2412500,36.8028,10.1797,1
+Vienna,Austria,2400000,48.2,16.3666,0
+Jilin,China,2396000,43.85,126.55,0
+Omdurman,Sudan,2395159,15.6167,32.48,0
+Bandung,Indonesia,2394000,-6.95,107.57,0
+Nanchang,China,2350000,28.68,115.88,0
+Wenzhou,China,2350000,28.02,120.6501,1
+Tampa,United States of America,2314000,27.947,-82.4586,1
+Vancouver,Canada,2313328,49.2734,-123.1216,1
+Denver,United States of America,2313000,39.7392,-104.984,0
+Birmingham,United Kingdom,2285000,52.475,-1.92,0
+Baltimore,United States of America,2255000,39.3,-76.62,1
+Cali,Colombia,2254000,3.4,-76.5,0
+Naples,Italy,2250000,40.84,14.245,1
+Sendai,Japan,2250000,38.2871,141.0217,1
+Manchester,United Kingdom,2230000,53.5004,-2.248,1
+St. Louis,United States of America,2199000,38.635,-90.24,0
+Puebla,Mexico,2195000,19.05,-98.2,0
+Tripoli,Libya,2189000,32.8925,13.18,1
+Tashkent,Uzbekistan,2184000,41.3117,69.2949,0
+Havana,Cuba,2174000,23.132,-82.3642,1
+Nanchong,China,2174000,30.7804,106.13,0
+Belém,Brazil,2167000,-1.45,-48.48,1
+Nanning,China,2167000,22.82,108.32,0
+Patna,India,2158000,25.625,85.13,0
+Santo Domingo,Dominican Republic,2154000,18.4701,-69.9001,1
+Ürümqi,China,2151000,43.805,87.575,0
+Zaozhuang,China,2145000,34.88,117.57,0
+Baku,Azerbaijan,2122300,40.3953,49.8622,1
+Accra,Ghana,2121000,5.55,-0.2167,1
+Yantai,China,2116000,37.5304,121.4,1
+Medan,Indonesia,2115000,3.58,98.65,1
+Santa Cruz,Bolivia,2102998,-17.7539,-63.226,0
+Xuzhou,China,2091000,34.28,117.18,0
+Linyi,China,2082000,35.08,118.33,0
+Maracaibo,Venezuela,2072000,10.73,-71.66,1
+Kuwait,Kuwait,2063000,29.3697,47.9783,1
+Hiroshima,Japan,2045000,34.3878,132.4429,1
+Baotou,China,2036000,40.6522,109.822,0
+Hefei,China,2035000,31.85,117.28,0
+Indore,India,2026000,22.7151,75.865,0
+Goiânia,Brazil,2022000,-16.72,-49.3,0
+Sanaa,Yemen,2008000,15.3547,44.2066,0
+Port-au-Prince,Haiti,1998000,18.541,-72.336,1
+Haiphong,Vietnam,1969000,20.83,106.6801,1
+Suzhou,China,1964000,33.6361,116.9789,0
+Nanyang,China,1944000,33.0004,112.53,0
+Bucharest,Romania,1942000,44.4334,26.0999,0
+Ningbo,China,1923000,29.88,121.55,1
+Douala,Cameroon,1906000,4.0604,9.71,1
+Cleveland,United States of America,1890000,41.47,-81.695,0
+Portland,United States of America,1875000,45.52,-122.68,0
+Asunción,Paraguay,1870000,-25.2964,-57.6415,0
+Brisbane,Australia,1860000,-27.455,153.0351,1
+Beirut,Lebanon,1846000,33.872,35.5097,1
+Pittsburgh,United States of America,1838000,40.43,-80.0,0
+Las Vegas,United States of America,1823000,36.21,-115.22,0
+Kyoto,Japan,1805000,35.03,135.75,0
+Minsk,Belarus,1805000,53.9,27.5666,0
+Barranquilla,Colombia,1798000,10.96,-74.8,1
+Valencia,Venezuela,1770000,10.23,-67.98,1
+Hamburg,Germany,1757000,53.55,10.0,1
+Vadodara,India,1756000,22.31,73.18,1
+Manaus,Brazil,1753000,-3.1,-60.0,0
+Palembang,Indonesia,1749000,-2.98,104.75,1
+Wuxi,China,1749000,31.58,120.3,1
+San Bernardino,United States of America,1745000,34.1204,-117.3,0
+Brussels,Belgium,1743000,50.8333,4.3333,0
+Bhopal,India,1727000,23.25,77.41,0
+Hohhot,China,1726000,40.82,111.66,0
+Warsaw,Poland,1707000,52.25,21.0,0
+Rabat,Morocco,1705000,34.0253,-6.8361,1
+Quito,Ecuador,1701000,-0.215,-78.5001,0
+Antananarivo,Madagascar,1697000,-18.9166,47.5166,0
+Coimbatore,India,1696000,11.0,76.95,0
+Daqing,China,1693000,46.58,125.0,0
+Budapest,Hungary,1679000,47.5,19.0833,0
+San Jose,United States of America,1668000,37.3,-121.85,1
+Turin,Italy,1652000,45.0704,7.67,0
+Suzhou,China,1650000,31.3005,120.62,0
+Ludhiana,India,1649000,30.9278,75.8723,0
+Qiqihar,China,1641000,47.345,123.99,0
+Anshan,China,1639000,41.115,122.94,0
+Cincinnati,United States of America,1636000,39.1619,-84.4569,0
+Handan,China,1631000,36.58,114.48,0
+Isfahan,Iran,1628000,32.7,51.7,0
+Yaounde,Cameroon,1611000,3.8667,11.5167,0
+Sacramento,United States of America,1604000,38.575,-121.47,0
+Shantou,China,1601000,23.37,116.67,1
+Agra,India,1592000,27.1704,78.015,0
+La Paz,Bolivia,1590000,-16.498,-68.15,0
+Zhanjiang,China,1590000,21.2,110.38,1
+Abuja,Nigeria,1576000,9.0833,7.5333,0
+Harare,Zimbabwe,1572000,-17.8178,31.0447,0
+Khulna,Bangladesh,1553000,22.84,89.56,0
+Tijuana,Mexico,1553000,32.5,-117.08,1
+Santiago,Dominican Republic,1550753,19.5,-70.67,1
+Perth,Australia,1532000,-31.955,115.84,1
+Vishakhapatnam,India,1529000,17.73,83.305,1
+Multan,Pakistan,1522000,30.2,71.455,0
+Kochi,India,1519000,10.015,76.2239,1
+Gujranwala,Pakistan,1513000,32.1604,74.185,0
+Montevideo,Uruguay,1513000,-34.858,-56.1711,1
+Florence,Italy,1500000,43.78,11.25,0
+Bamako,Mali,1494000,12.65,-8.0,0
+Conakry,Guinea,1494000,9.5315,-13.6802,1
+Bursa,Turkey,1492000,40.2,29.07,1
+León,Mexico,1488000,21.15,-101.7,0
+Nasik,India,1473000,20.0004,73.78,0
+San Antonio,United States of America,1473000,29.4873,-98.5073,0
+Kansas City,United States of America,1469000,39.1071,-94.6041,0
+Daejeon,South Korea,1468000,36.3355,127.425,0
+Neijiang,China,1466000,29.5804,105.05,0
+Phnom Penh,Cambodia,1466000,11.55,104.9166,0
+Quanzhou,China,1463000,24.9,118.58,1
+Kharkiv,Ukraine,1461000,50.0,36.25,0
+Hyderabad,Pakistan,1459000,25.38,68.375,0
+Córdoba,Argentina,1452000,-31.4,-64.1823,0
+Lomé,Togo,1452000,6.1319,1.2228,1
+Huainan,China,1451000,32.63,116.98,0
+Doha,Qatar,1450000,25.2866,51.533,1
+Kuala Lumpur,Malaysia,1448000,3.1667,101.7,1
+Maputo,Mozambique,1446000,-25.9553,32.5892,1
+Kaduna,Nigeria,1442000,10.52,7.44,0
+Ft. Worth,United States of America,1440454,32.74,-97.34,0
+Gwangju,South Korea,1440000,35.171,126.9104,1
+Indianapolis,United States of America,1436000,39.75,-86.17,0
+San Salvador,El Salvador,1433000,13.71,-89.203,1
+Lyon,France,1423000,45.77,4.83,0
+Kampala,Uganda,1420000,0.3167,32.5833,0
+Tabriz,Iran,1413000,38.0863,46.3012,0
+The Hague,Netherlands,1406000,52.08,4.27,1
+Davao,Philippines,1402000,7.11,125.63,1
+Marseille,France,1400000,43.29,5.375,1
+Meerut,India,1398000,29.0004,77.7,0
+Mianyang,China,1396000,31.47,104.77,0
+Semarang,Indonesia,1396000,-6.9666,110.42,1
+Faridabad,India,1394000,28.4333,77.3167,0
+Novosibirsk,Russia,1389000,55.03,82.96,0
+Milwaukee,United States of America,1388000,43.0527,-87.92,0
+Makkah,Saudi Arabia,1385000,21.43,39.82,0
+Dubai,United Arab Emirates,1379000,25.23,55.28,1
+Auckland,New Zealand,1377200,-36.8481,174.763,1
+Brazzaville,Congo (Brazzaville),1355000,-4.2592,15.2847,0
+Lubumbashi,Congo (Kinshasa),1352000,-11.68,27.48,0
+Varanasi,India,1352000,25.33,83.0,0
+Orlando,United States of America,1350000,28.51,-81.38,0
+Ghaziabad,India,1341000,28.6604,77.4084,0
+Pretoria,South Africa,1338000,-25.7069,28.2294,0
+Asansol,India,1328000,23.6833,86.9833,0
+Lusaka,Zambia,1328000,-15.4166,28.2833,0
+Mosul,Iraq,1316000,36.345,43.145,0
+Yekaterinburg,Russia,1313000,56.85,60.6,0
+Peshawar,Pakistan,1303000,34.005,71.535,0
+Jamshedpur,India,1300000,22.7875,86.1975,0
+Mandalay,Myanmar,1300000,21.97,96.085,0
+Mbuji-Mayi,Congo (Kinshasa),1295000,-6.15,23.6,0
+Madurai,India,1294000,9.92,78.12,0
+Adana,Turkey,1293000,36.995,35.32,1
+Jabalpur,India,1285000,23.1751,79.9551,0
+San José,Costa Rica,1284000,9.935,-84.0841,0
+Panama City,Panama,1281000,8.968,-79.533,1
+Nizhny Novgorod,Russia,1278000,56.333,44.0001,0
+Chifeng,China,1277000,42.27,118.95,0
+Munich,Germany,1275000,48.1299,11.575,0
+Huaiyin,China,1264000,33.58,119.03,0
+Stockholm,Sweden,1264000,59.3508,18.0973,1
+Ujungpandang,Indonesia,1262000,-5.14,119.432,1
+Rajkot,India,1260000,22.31,70.8,0
+Dhanbad,India,1246000,23.8004,86.42,0
+Geneva,Switzerland,1240000,46.21,6.14,0
+Shiraz,Iran,1240000,29.63,52.57,0
+Tianshui,China,1225000,34.6,105.92,0
+Lupanshui,China,1221000,26.5944,104.8333,0
+Seville,Spain,1212045,37.405,-5.98,0
+Amritsar,India,1212000,31.64,74.87,0
+Vila Velha,Brazil,1209091,-20.3676,-40.318,1
+Almaty,Kazakhstan,1209000,43.325,76.915,0
+Rosario,Argentina,1203000,-32.9511,-60.6663,0
+Allahabad,India,1201000,25.455,81.84,0
+Benin City,Nigeria,1190000,6.3405,5.62,0
+Maceió,Brazil,1186000,-9.62,-35.73,1
+Sofia,Bulgaria,1185000,42.6833,23.3167,0
+Banghazi,Libya,1180000,32.1167,20.0667,1
+Raleigh,United States of America,1163515,35.8188,-78.6447,0
+Prague,Czech Republic,1162000,50.0833,14.466,0
+Austin,United States of America,1161000,30.2669,-97.7428,0
+Glasgow,United Kingdom,1160000,55.8744,-4.2507,1
+Ouagadougou,Burkina Faso,1149000,12.3703,-1.5247,0
+Adelaide,Australia,1145000,-34.935,138.6,1
+Ottawa,Canada,1145000,45.4167,-75.7,0
+Torreón,Mexico,1144000,25.5701,-103.42,0
+Srinagar,India,1140000,34.1,74.815,0
+Samara,Russia,1137000,53.195,50.1513,0
+Vijayawada,India,1137000,16.52,80.63,0
+Omsk,Russia,1135000,54.99,73.4,0
+Newcastle,Australia,1134616,-32.8453,151.815,1
+Yulin,China,1127000,22.63,110.15,0
+Helsinki,Finland,1115000,60.1756,24.9341,1
+Kazan,Russia,1115000,55.7499,49.1263,0
+Aurangabad,India,1113000,19.8957,75.3203,0
+Calgary,Canada,1110000,51.083,-114.08,0
+Zürich,Switzerland,1108000,47.38,8.55,0
+Yerevan,Armenia,1102000,40.1812,44.5136,0
+Ankang,China,1100000,32.68,109.02,0
+Huambo,Angola,1100000,-12.75,15.76,0
+Mogadishu,Somalia,1100000,2.0667,45.3667,1
+Tbilisi,Georgia,1100000,41.725,44.7908,0
+Belgrade,Serbia,1099000,44.8186,20.468,0
+Bhilai,India,1097000,21.2167,81.4333,0
+Chelyabinsk,Russia,1091000,55.155,61.4387,0
+Natal,Brazil,1088000,-5.78,-35.24,1
+Dushanbe,Tajikistan,1086244,38.56,68.7739,0
+København,Denmark,1085000,55.6786,12.5635,1
+Memphis,United States of America,1081000,35.12,-90.0,0
+Amman,Jordan,1060000,31.95,35.9333,0
+Dublin,Ireland,1059000,53.3331,-6.2489,1
+Edmonton,Canada,1058000,53.55,-113.5,0
+Sholapur,India,1057000,17.6704,75.9,0
+Rostov,Russia,1052000,47.2346,39.7127,1
+Dnipro,Ukraine,1050000,48.48,35.0,0
+Xining,China,1048000,36.62,101.77,0
+Norfolk,United States of America,1047869,36.85,-76.28,1
+Lille,France,1044000,50.65,3.08,0
+Ranchi,India,1044000,23.37,85.33,0
+Monrovia,Liberia,1041000,6.3106,-10.8048,1
+São Luís,Brazil,1038000,-2.516,-44.266,1
+Amsterdam,Netherlands,1031000,52.35,4.9166,1
+Jerusalem,Israel,1029300,31.7784,35.2066,0
+Guatemala,Guatemala,1024000,14.6211,-90.527,0
+Florianópolis,Brazil,1023000,-27.58,-48.52,1
+Port Elizabeth,South Africa,1021000,-33.97,25.6,1
+Jiamusi,China,1020000,46.83,130.35,0
+Port Harcourt,Nigeria,1020000,4.81,7.01,1
+Bridgeport,United States of America,1018000,41.18,-73.2,1
+Ufa,Russia,1018000,54.79,56.04,0
+Buffalo,United States of America,1016000,42.88,-78.88,0
+Hengyang,China,1016000,26.88,112.59,0
+Medina,Saudi Arabia,1010000,24.5,39.58,0
+Fez,Morocco,1002000,34.0546,-5.0004,0
+Aden,Yemen,1000000,12.7797,45.0095,1
+Baoshan,China,1000000,25.12,99.15,0
+Da Nang,Vietnam,1000000,16.06,108.25,1

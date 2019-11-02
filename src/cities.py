@@ -10,5 +10,5 @@ def load_cities(path):
 
 def cluster_cities(frame, k, seed):
     columns = ["latitude", "longitude"]
-    model = KMeans(n_clusters=k, random_state=seed)
+    model = KMeans(n_clusters=k, random_state=seed, n_init=10)
     return model.fit_predict(frame[columns].values)

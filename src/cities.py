@@ -1,5 +1,6 @@
 import pandas
 from sklearn.cluster import KMeans
+from sklearn.metrics import silhouette_score
 
 
 def load_cities(path):
@@ -12,3 +13,18 @@ def cluster_cities(frame, k, seed):
     columns = ["latitude", "longitude"]
     model = KMeans(n_clusters=k, random_state=seed, n_init=10)
     return model.fit_predict(frame[columns].values)
+
+
+def cluster_sizes(frame, k, seed):
+    labels = cluster_cities(frame, k, seed)
+    counts = {}
+    for label in labels:
+        key = int(label)
+        counts[key] = counts.get(key, 0) + 1
+    return counts
+
+
+def silhouette(frame, k, seed):
+    labels = cluster_cities(frame, k, seed)
+    columns = ["latitude", "longitude"]
+    return float(silhouette_score(frame[columns].values, labels))

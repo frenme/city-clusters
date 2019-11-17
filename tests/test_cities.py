@@ -5,7 +5,7 @@ import unittest
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "src"))
 
-from cities import cluster_cities, load_cities
+from cities import cluster_cities, cluster_sizes, load_cities, silhouette
 
 
 class CityTest(unittest.TestCase):
@@ -16,6 +16,10 @@ class CityTest(unittest.TestCase):
         labels = list(cluster_cities(frame, 2, 1))
         self.assertEqual(len(labels), 395)
         self.assertEqual(set(labels), set([0, 1]))
+        score = silhouette(frame, 2, 1)
+        self.assertTrue(score > 0.0)
+        sizes = cluster_sizes(frame, 2, 1)
+        self.assertEqual(sizes[0] + sizes[1], 395)
 
 
 if __name__ == "__main__":

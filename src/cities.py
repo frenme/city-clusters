@@ -38,3 +38,13 @@ def inertia_curve(frame, ks, seed):
         model.fit(frame[columns].values)
         values.append(float(model.inertia_))
     return values
+
+
+def biggest_city(frame, k, seed):
+    work = frame.copy()
+    work["label"] = cluster_cities(frame, k, seed)
+    best = {}
+    for label, group in work.groupby("label"):
+        row = group.sort_values("population", ascending=False).iloc[0]
+        best[int(label)] = row["name"]
+    return best

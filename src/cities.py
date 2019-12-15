@@ -48,3 +48,9 @@ def biggest_city(frame, k, seed):
         row = group.sort_values("population", ascending=False).iloc[0]
         best[int(label)] = row["name"]
     return best
+
+
+def coast_share(frame, k, seed):
+    work = frame.copy()
+    work["label"] = cluster_cities(frame, k, seed)
+    return {int(label): float(group["coast"].mean()) for label, group in work.groupby("label")}
